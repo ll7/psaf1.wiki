@@ -1,4 +1,5 @@
 <ul>
+  <li><a href="https://github.com/ll7/psaf1/wiki/Home">Home</a></li>
   <li><a href="https://github.com/ll7/psaf1/wiki/Milestones">Milestones</a></li>
   <li>Doku
     <ul>
