@@ -12,11 +12,12 @@ source ~/.bashrc
 ```
 
 # Dependencies
+### ROS Packages
 ``` bash
 sudo apt-get install ros-noetic-move-base ros-noetic-teb-local-planner ros-noetic-costmap-converter ros-noetic-map-server ros-noetic-lanelet2
 ```
 
-### OpenDRIVE 2 Lanelet
+### Python Packages
 ``` bash
-pip install opendrive2lanelet
+pip install opendrive2lanelet simple-pid
 ```
