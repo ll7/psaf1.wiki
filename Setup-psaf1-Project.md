@@ -9,15 +9,14 @@ ln -s ~/psaf1/psaf_ros/ ~/carla-ros-bridge/catkin_ws/src/
 cd ~/carla-ros-bridge/catkin_ws
 catkin_make
 source ~/.bashrc
+```
 
+# Dependencies
+``` bash
+sudo apt-get install ros-noetic-move-base ros-noetic-teb-local-planner ros-noetic-costmap-converter ros-noetic-map-server ros-noetic-lanelet2
+```
 
-# start CARLA + rviz + roscore
-roscore
-~/carla0.9.10.1/CarlaUE4.sh -windowed -ResX=160 -ResY=120
-roslaunch carla_ros_bridge carla_ros_bridge_with_rviz.launch
-# spawn vehicle
-roslaunch carla_ego_vehicle carla_example_ego_vehicle.launch
-
-# start test_script
-rosrun psaf_steering hello.py
+### OpenDRIVE 2 Lanelet
+``` bash
+pip install opendrive2lanelet
 ```
