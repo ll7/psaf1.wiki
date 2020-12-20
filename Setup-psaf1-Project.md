@@ -15,10 +15,10 @@ source ~/.bashrc
 ### ROS Packages
 ``` bash
 sudo apt-get install ros-noetic-move-base ros-noetic-teb-local-planner ros-noetic-costmap-converter
-ros-noetic-map-server ros-noetic-lanelet2
+ros-noetic-map-server ros-noetic-lanelet2 ros-noetic-cv-bridge
 ```
 
 ### Python Packages
 ``` bash
-pip install opendrive2lanelet simple-pid
+pip install opendrive2lanelet simple-pid torch
 ```
