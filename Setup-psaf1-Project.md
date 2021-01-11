@@ -19,5 +19,5 @@ sudo apt-get install ros-noetic-move-base ros-noetic-teb-local-planner ros-noeti
 
 ### Python Packages
 ``` bash
-pip install opendrive2lanelet simple-pid torch torchvision seaborn tqdm pandas
+pip install opendrive2lanelet simple-pid torch torchvision seaborn tqdm pandas pyyaml
 ```
