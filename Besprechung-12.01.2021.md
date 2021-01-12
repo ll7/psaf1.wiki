@@ -9,8 +9,9 @@ _**2 Wochen Sprint**_
 * **Local Planner -> Infos zu Hindernissen publishen, Neuplanung in Global_Planner starten** JoWJoF (SebTo)
 * **Common Roads -> Neuplanung erweitern** SebTo
 * **Common Roads -> Global_Plan bei Nichtberücksichtigung von Verkehrsregeln (Recherche/Ansatz)** SebTo
+* **Perception -> Stoppschilder erkennen, falls gefordert; Optimierung** Ma
 * Local Planner -> Verarbeitung Ampelinformationen, Stoppschilder
-* Markus?
+
 
 
 # Fragen
