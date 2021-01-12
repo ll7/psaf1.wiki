@@ -1,6 +1,6 @@
 # Issues
 ## Weitergeführt
-* **Local Planner -> Verarbeitung Schilderinformationen **[Issue #37](https://github.com/ll7/psaf1/issues/37) JohMa
+* **Local Planner -> Verarbeitung Schilderinformationen ** [Issue #37](https://github.com/ll7/psaf1/issues/37) JohMa
 
 ## Neu
 * **Local Planner -> Dynam. Objekte erkennen und vor diesen Halten** JohJoW
