@@ -1,15 +1,20 @@
 # Setup User Project
 
+## Run in bash
 ``` bash
 # setup project
 git clone https://github.com/ll7/psaf1.git
 ln -s ~/psaf1/psaf_ros/ ~/carla-ros-bridge/catkin_ws/src/
-
 # build project
 cd ~/carla-ros-bridge/catkin_ws
 catkin_make
 source ~/.bashrc
 ```
+
+## Further Steps
+1. Download the models using the link given in the file 'psaf_perception/models/download-link_for_weights.txt' and copy them to 'psaf_perception/models/'.
+
+
 
 # Dependencies
 ### ROS Packages
