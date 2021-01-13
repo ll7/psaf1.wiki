@@ -15,10 +15,10 @@ _**2 Wochen Sprint**_
 
 
 # Fragen
-* kmh/mph Schilder?
-* Straßenschilder aus Engine auslesen?
-* Neue Stoppschilder? -> Karten einschränken?
-* Zweiter Pc?
-* Arbeitsaufteilung - Bewertung?
+ - [ ] kmh/mph Schilder?
+ - [ ] Straßenschilder aus Engine auslesen?
+ - [ ] Neue Stoppschilder? -> Karten einschränken?
+ - [ ] zweiter Pc?
+ - [ ] Arbeitsaufteilung - Bewertung?
 
 
