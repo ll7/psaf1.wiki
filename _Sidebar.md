@@ -7,3 +7,5 @@
 * Besprechungen
   * [14.11.2020](https://github.com/ll7/psaf1/wiki/besprechung_14-11-20)
   * [12.01.2021](https://github.com/ll7/psaf1/wiki/Besprechung-12.01.2021)
+* Abgaben
+  * [13.01.2021](https://github.com/ll7/psaf1/wiki/Abgabe-13.01.2021)
