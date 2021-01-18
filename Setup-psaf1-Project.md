@@ -24,5 +24,9 @@ sudo apt-get install ros-noetic-move-base ros-noetic-teb-local-planner ros-noeti
 
 ### Python Packages
 ``` bash
-pip install opendrive2lanelet simple-pid torch torchvision seaborn tqdm pandas pyyaml
+pip install simple-pid torch torchvision seaborn tqdm pandas pyyaml
+
+Für Installation von OpendriveToLanelet
+pip3 install 'commonroad-io==2020.2'
+Da 2020.3 Incompatibel
 ```
