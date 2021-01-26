@@ -1,10 +1,12 @@
 # Issues:
 ## Weitergeführt:
-* Local Planner->Ampelinformationen verarbeiten (Ma Joh)
+* Local Planner->Ampelinformationen verarbeiten [Ma Joh]
 
 ## Neu:
-* Commonroads anreichern: Hinzufügen der Informationen aus der HD-Map 
-* Planner -> U-turn bei fahren ohne Verkehrsregeln
-* Local Planner -> Spurwechsel Kollision vermeiden
-* Local Planner -> Stoppschild Kreuzung prüfen (RAYTRACING)
-* Local Planner -> Neuplanung nicht vor Kreuzungen
+* Commonroads anreichern: Hinzufügen der Informationen aus der HD-Map [Seb To]
+* Commonroads: Message um Zeitdauer erweitern (pro Punkt) [Seb To]
+* Global Planner -> U-turn bei fahren ohne Verkehrsregeln (Planen) [Seb To]
+* Local Planner -> U-turn bei fahren ohne Verkehrsregeln (Anfrage managen, check ob möglich) [Ma Joh]
+* Local Planner -> Spurwechsel Kollision vermeiden [JoW JoF]
+* Local Planner -> Stoppschild Kreuzung prüfen (RAYTRACING) [JoW JoF]
+* Local Planner -> Neuplanung validieren (Heuristik über Zeit/Länge; nicht vor Kreuzung) [JoW JoF]
