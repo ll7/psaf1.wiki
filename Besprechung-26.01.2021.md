@@ -13,3 +13,4 @@
 * Local Planner -> Neuplanung validieren (Heuristik über Zeit/Länge; nicht vor Kreuzung) [JoW JoF]
 # Fragen:
 * KI-Autos nehmen Vorfahrt? Was dann? Strafzeit?
+* Anderes Auto? Gangwechsel seltsam bei BMW
