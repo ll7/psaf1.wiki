@@ -4,7 +4,7 @@
 
 ## Neu:
 * Commonroads anreichern: Hinzufügen der Informationen aus der HD-Map [Seb To]
-* Local Planner -> Verarbeitung des angereicherten Plans [JoW JoF]
+* Local Planner -> Verarbeitung des angereicherten Plans (Speed, Stopp, laneletID) [JoW JoF]
 * Commonroads: Message um Zeitdauer erweitern (pro Punkt) [Seb To]
 * Global Planner -> U-turn bei fahren ohne Verkehrsregeln (Planen) [Seb To]
 * Local Planner -> U-turn bei fahren ohne Verkehrsregeln (Anfrage managen, check ob möglich) [Ma Joh]
