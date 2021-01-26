@@ -11,3 +11,5 @@
 * Local Planner -> Spurwechsel Kollision vermeiden [JoW JoF]
 * Local Planner -> Stoppschild Kreuzung prüfen (RAYTRACING) [JoW JoF]
 * Local Planner -> Neuplanung validieren (Heuristik über Zeit/Länge; nicht vor Kreuzung) [JoW JoF]
+# Fragen:
+* KI-Autos nehmen Vorfahrt? Was dann? Strafzeit?
