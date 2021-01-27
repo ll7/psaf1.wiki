@@ -11,6 +11,9 @@
 * Local Planner -> Spurwechsel Kollision vermeiden [JoW JoF]
 * Local Planner -> Stoppschild Kreuzung prüfen (RAYTRACING) [JoW JoF]
 * Local Planner -> Neuplanung validieren (Heuristik über Zeit/Länge; nicht vor Kreuzung) [JoW JoF]
+* Acting  -> Längsdynamik-Regler ggf anpassen (Mehrere Regler für die Situationen, wie Abstandhalten oder an Kreuzunghalten)
 # Fragen:
 * KI-Autos nehmen Vorfahrt? Was dann? Strafzeit?
+   -> Neustart der Simulation
 * Anderes Auto? Gangwechsel seltsam bei BMW
+   -> Absprache mit PSAF 2 durch Lennart bzgl. Wechsel zu Tesla Model3
