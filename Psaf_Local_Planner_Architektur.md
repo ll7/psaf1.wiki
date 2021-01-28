@@ -24,11 +24,8 @@
  * raytraceSemiCircle()
  * checkForSlowCar()
  * check_distance_forward()
-
  * U-Turn
  * Kreuzung prüfen
-
-
 
 ### Konvention:
  * Klassen: UpperCamelCase
