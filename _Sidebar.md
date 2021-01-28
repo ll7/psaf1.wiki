@@ -4,6 +4,7 @@
   * [Befehle](https://github.com/ll7/psaf1/wiki/Befehle)
   * [Geschwindigkeit auslesen](https://github.com/ll7/psaf1/wiki/Geschwindigkeit-auslesen)
   * [Setup psaf1 Project](https://github.com/ll7/psaf1/wiki/Setup-psaf1-Project)
+  * [Local Planner Architektur](https://github.com/ll7/psaf1/wiki/Psaf_Local_Planner_Architektur)
 * Besprechungen
   * [14.11.2020](https://github.com/ll7/psaf1/wiki/besprechung_14-11-20)
   * [12.01.2021](https://github.com/ll7/psaf1/wiki/Besprechung-12.01.2021)
