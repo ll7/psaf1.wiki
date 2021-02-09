@@ -2,6 +2,7 @@
 * Planning Preprocessor (Auto spawnen, ziel setzen, ...)
 * Fallunterscheidung Teil A&B, Aufteilung/Anpassung des Localplanner  -> Verhalten bei Kreuzungen und max speed
 * None Checker im Global Planner einbauen
+* Doku
 
 ## Step 2: Enhancements: 
 * psaf_planning in psaf_global_planner umbenennen
@@ -10,3 +11,7 @@
 
 ## Step 3: Profit:
 ![](https://cdn.betterttv.net/emote/5f1b0186cf6d2144653d2970/3x)
+
+
+## Fragen:
+* UTurn bei Fahren mit Regeln
