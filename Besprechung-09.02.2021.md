@@ -3,6 +3,7 @@
 * Fallunterscheidung Teil A&B, Aufteilung/Anpassung des Localplanner  -> Verhalten bei Kreuzungen und max speed
 * None Checker im Global Planner einbauen
 * Stoppschilder beim Kreisverkehr einfügen (evtl.?)
+* Serialisieren der XRoute Message für den Scenario Runner
 * Doku
 
 ## Step 2: Enhancements: 
