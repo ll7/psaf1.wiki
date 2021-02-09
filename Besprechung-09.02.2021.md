@@ -2,6 +2,7 @@
 * Planning Preprocessor (Auto spawnen, ziel setzen, ...)
 * Fallunterscheidung Teil A&B, Aufteilung/Anpassung des Localplanner  -> Verhalten bei Kreuzungen und max speed
 * None Checker im Global Planner einbauen
+* Stoppschilder beim Kreisverkehr einfügen (evtl.?)
 * Doku
 
 ## Step 2: Enhancements: 
