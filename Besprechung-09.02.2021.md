@@ -11,6 +11,7 @@
 * Bugs, die die Joniten finden, fixen.
 * Test Perception Speed up um Message aging zu reduzieren (Markus)
 * Delay bei Stoppschild (Markus)
+* Linksabbiegen auf einer Kreuzung ohne Ampel und ohne Stoppschild; Preprocessing des global plans
 
 ## Step 3: Profit:
 ![](https://cdn.betterttv.net/emote/5f1b0186cf6d2144653d2970/3x)
