@@ -1,15 +1,15 @@
 ## Step 1: Neue Issues: 
-* Planning Preprocessor (Auto spawnen, ziel setzen, ...)
-* Fallunterscheidung Teil A&B, Aufteilung/Anpassung des Localplanner  -> Verhalten bei Kreuzungen und max speed
-* None Checker im Global Planner einbauen
-* Stoppschilder beim Kreisverkehr einfügen (evtl.?)
-* Serialisieren der XRoute Message für den Scenario Runner
-* Doku
+* Planning Preprocessor (Auto spawnen, ziel setzen, ...) (Joh)
+* Fallunterscheidung Teil A&B, Aufteilung/Anpassung des Localplanner  -> Verhalten bei Kreuzungen und max speed (Mark, Joh, Jon, Jon)
+* None Checker im Global Planner einbauen (Tob, Bast)
+* Stoppschilder beim Kreisverkehr einfügen (evtl.?) (Tob, Bast)
+* Serialisieren der XRoute Message für den Scenario Runner (Bast)
+* Doku (alle)
 
 ## Step 2: Enhancements: 
-* psaf_planning in psaf_global_planner umbenennen
+* psaf_planning in psaf_global_planner umbenennen (Tob)
 * Bugs, die die Joniten finden, fixen.
-* Test Perception Speed up um Message aging zu reduzieren
+* Test Perception Speed up um Message aging zu reduzieren (Markus)
 
 ## Step 3: Profit:
 ![](https://cdn.betterttv.net/emote/5f1b0186cf6d2144653d2970/3x)
