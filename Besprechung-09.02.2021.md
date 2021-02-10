@@ -10,6 +10,7 @@
 * psaf_planning in psaf_global_planner umbenennen (Tob)
 * Bugs, die die Joniten finden, fixen.
 * Test Perception Speed up um Message aging zu reduzieren (Markus)
+* Delay bei Stoppschild (Markus)
 
 ## Step 3: Profit:
 ![](https://cdn.betterttv.net/emote/5f1b0186cf6d2144653d2970/3x)
